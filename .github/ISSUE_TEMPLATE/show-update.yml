@@ -1,0 +1,68 @@
+name: Add or correct show information
+description: More circulating shows, a date or network correction, a theme, a log, or a duplicate entry.
+title: "[Update] "
+labels: ["update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep Hickerson's *Ultimate History* current. You don't need to know Git or Markdown: describe the change and where it came from, and a maintainer will make the edit.
+
+        Not sure whether something belongs here? Ask in [Discussions](https://github.com/briankavanaugh/hickerson-ultimate-history/discussions) first.
+  - type: input
+    id: show
+    attributes:
+      label: Show
+      description: The title as it appears in the book. A link to the entry helps if you have it.
+      placeholder: "Fibber McGee and Molly"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      multiple: true
+      options:
+        - More circulating shows / episodes available
+        - Broadcast dates, network, day or time
+        - Sponsor, cast or description
+        - Theme music
+        - Log or reference book
+        - Entry is a duplicate or is filed under the wrong title
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: The change
+      description: What should be added or corrected? For dates, use the book's style (month/day/year). For a correction, say what the entry says now and what it should say.
+      placeholder: |
+        3 more shows available; 4/12/38; 5/3/38; 6/7/38
+
+        or
+
+        Entry says 10/1/47 – 7/21/48, ABC, Wed. Should be Thu, 9 pm per Radio Guide for 10/4/47.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where does this come from? A dealer or club catalog, a published log or book, a Radio Guide or newspaper listing, a recording you hold, etc.
+      placeholder: "Recordings in my collection, transferred from ETs; also listed in the SPERDVAC catalog"
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Your source initials if you're already in the Sources list (for example JHa or DR), or the name you'd like credited.
+      placeholder: "JHa"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the show's current entry and this information isn't already there.
+          required: true

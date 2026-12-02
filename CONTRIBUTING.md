@@ -2,6 +2,8 @@
 
 Corrections and additions are welcome: new circulating shows, fixed dates, better programming details, merged duplicates. Hickerson's own wording is kept wherever possible, so changes should be clearly sourced additions or fixes rather than rewrites.
 
+**Not comfortable with Git?** [Open an issue](https://github.com/briankavanaugh/hickerson-ultimate-history/issues/new/choose) and pick a form: *Add or correct show information* or *Add a show that isn't in the book*. Describe the change and its source, and a maintainer will make the edit. Questions go in [Discussions](https://github.com/briankavanaugh/hickerson-ultimate-history/discussions).
+
 ## Where things live
 
 | Path | Contents |

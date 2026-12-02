@@ -1,0 +1,55 @@
+name: Add a show that isn't in the book
+description: A network, syndicated, regional or foreign program with no entry yet.
+title: "[New show] "
+labels: ["new show"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a program that has no entry at all. If the show is in the book under another title, use **Add or correct show information** instead.
+
+        Give whatever you know; partial information is still useful. Hickerson listed many shows with little or no detail, hoping someone could fill them in.
+  - type: input
+    id: title
+    attributes:
+      label: Show title
+      description: The main title, plus any alternate titles in parentheses.
+      placeholder: "Adventures of Tommy Bernard (also called Tommy Bernard Presents)"
+    validations:
+      required: true
+  - type: input
+    id: kind
+    attributes:
+      label: Type of show and stars
+      placeholder: "Crime drama; with Les Tremayne"
+  - type: textarea
+    id: runs
+    attributes:
+      label: Broadcast history
+      description: Dates, sponsor, network or station, day, length and time (Eastern), one run per line. Say if it was syndicated, regional, local or an audition.
+      placeholder: |
+        6/9/46 – 9/1/46, Helbros, Mut, Sun, 5:30 pm
+        1951, audition, not broadcast
+  - type: textarea
+    id: circulating
+    attributes:
+      label: Circulating shows
+      description: How many episodes are available to collectors, with dates or episode numbers if known.
+      placeholder: "2 shows available; 12/19/39; 1/9/40"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Theme, logs and other notes
+      placeholder: "Theme – “Anchors Aweigh”. Log by Jerry Haendiges."
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where does this come from? A catalog, published log or book, Radio Guide or newspaper listing, a recording you hold, etc.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Your source initials if you're already in the Sources list, or the name you'd like credited.
