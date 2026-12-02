@@ -4,7 +4,7 @@
 
 Copyright © 1992, 1996, 2001, 2005, 2010, 2015 by Jay Hickerson. All rights reserved. No part of this book may be reproduced or utilized in any form or by any means, electronic or mechanical, including photocopying, recording, or by any information storage or retrieval systems, without permission in writing from the publisher.
 
-For information contact: Jay Hickerson, 27436 Desert Rose Ct. (352) 728-6731; FAX (352) 728-2405; E-mail JayHick@aol.com *(contact details as printed in January 2015)*
+For information contact: [The Old Time Radio Researchers](https://www.otrr.org).
 
 *Original edition: January 2015. Printed by Presto Print II/Minuteman Press, Hamden, CT.*
 
