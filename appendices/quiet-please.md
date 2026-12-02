@@ -1,0 +1,105 @@
+[Contents](../README.md)
+
+# Quiet, Please
+
+*The following shows are available*
+
+- **5/22/47** How Are You Pal? (Audition)
+- **6/8/47** Nothing Behind the Door
+- **6/15/47** I Have Been Looking For You
+- **6/22/47** We Were Here First
+- **6/29/47** The Ticket Taker
+- **7/20/47** Cornelia
+- **7/27/47** I Remember Tomorrow
+- **8/3/47** Inquest
+- **8/10/47** Bring Me To Life
+- **9/3/47** Three Sides To a Story
+- **9/10/47** How Are You Pal?
+- **9/15/47** The Big Box
+- **9/26/47** The Low Road
+- **10/6/47** Not Enough Time
+- **10/13/47** Camera Obscura
+- **10/27/47** La Fille aux Cheveaux de Lin
+- **10/27/47** Don’t Tell Me About Halloween
+- **11/3/47** Take Me Out To the Graveyard
+- **11/10/47** Three
+- **11/17/47** Kill Me Again
+- **11/24/47** In Memory of Bernadine
+- **12/1/47** Come In Eddie
+- **12/8/47** Some People Don’t Die
+- **12/15/47** Little Fellow
+- **12/22/47** Berlin 1945
+- **12/29/47** Rain on New Year’s Eve
+- **1/5/48** Little Visitor
+- **1/12/48** Room Where the Ghosts Lived
+- **1/19/48** Baker’s Dozen
+- **1/26/48** Green Light
+- **2/2/48** The Pathetic Fallacy
+- **2/9/48** A Red and White Guidon
+- **2/16/48** Whence Came You?
+- **2/23/48** Put on the Dead Man’s Coat
+- **3/1/48** Sketch For a Screenplay
+- **3/8/48** Never Send To Know
+- **3/15/48** Meeting At Ticonderoga
+- **3/22/48** A Night to Forget
+- **3/29/48** Quiet, Please
+- **4/5/48** I Always Marry Juliet
+- **4/12/48** Twelve to Five
+- **4/19/48** Clarissa
+- **4/26/48** Thirteen and Eight
+- **5/3/48** How Beautiful Upon the Mountain
+- **5/10/48** There Are Shadows Here
+- **5/17/48** Gem of Purest Ray
+- **5/24/48** In the House Where I Was Born
+- **6/7/48** One Hundred Thousand Diameters
+- **6/14/48** Not Responsible After Thirty Years
+- **6/28/48** Let the Lilies Consider
+- **7/5/48** Wahine Tahiti
+- **7/19/48** As Long As I Live
+- **7/26/48** The Man Who Stole a Planet
+- **8/2/48** It is Later Than You Think
+- **8/9/48** The Thing on the Fourble Floor
+- **8/16/48** Presto-Change-o, I’m Sure
+- **8/23/48** Three Thousand Words
+- **8/30/48** Motive
+- **9/6/48** The Third Man’s Story
+- **9/13/48** Symphony in D Minor
+- **9/19/48** Anonymous
+- **9/26/48** Light the Lamp For Me
+- **10/3/48** Meet John Smith, John
+- **10/10/48** Beazar’s Cellar
+- **10/17/48** And Jeannie Dreams of Me
+- **10/24/48** Good Ghost
+- **10/31/48** Calling All Souls
+- **11/7/48** Adam and the Darkest Day
+- **11/14/48** The Evening and the Morning
+- **11/21/48** One for the Book
+- **11/28/48** My Son, John
+- **12/5/48** Very Important Person
+- **12/26/48** Berlin - 1945
+- **1/2/49** The Time of the Big Show
+- **1/9/49** Portrait of a Character
+- **1/16/49** Is This Murder?
+- **1/23/49** Summer Good-Bye
+- **1/30/49** Northern Lights
+- **2/6/49** Tap the Heat - Bogden
+- **2/13/49** Valentine
+- **2/20/49** Where Do You Get Your Ideas
+- **2/27/49** If I Should Wake Before I Die
+- **3/6/49** The Man Who Knew Everything
+- **3/13/49** Dark Rosaline
+- **3/20/49** The Smell of High Wines
+- **3/27/49** A Time to Be Born and A Time To Die
+- **4/3/49** The Venetian Blind Man
+- **4/10/49** Dialog for Tragedy
+- **4/17/49** Shadow of the Wings
+- **4/24/49** The Vale of Glencoe
+- **5/1/49** Dark Gray Magic
+- **5/8/49** Other Side of the Stars
+- **5/15/49** The Little Morning
+- **5/21/49** The Oldest Man in the World
+- **5/28/49** In the House Where I Was Born
+- **6/4/49** Tanglefoot
+- **6/11/49** The Hat, the Bed and John J. Catherine
+- **6/18/49** Pavane
+- **6/25/49** Quiet, Please

@@ -1,0 +1,12 @@
+# Source PDFs are kept out of the repository
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

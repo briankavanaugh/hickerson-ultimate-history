@@ -1,0 +1,98 @@
+[Contents](../README.md)
+
+# Companies and Products
+
+- What follows is a partial list of products made by many companies during the 30’s and 40’s.
+- **Affiliated Products** (see American Home)
+- **American Home** (some formerly Affiliated Products): Kolynos, Louis Phillipe, Hills Drops, Jad Salt, Anacin, BiSodol, Old English Floor Wax, Jocur, Kissproof, Outdoor Girl, Edna Wallace Hopper, Angelus Lipstick, Freezone, Heet
+- **American Tobacco Company**: Lucky Strike, Pall Mall, Roi Tan, Half and Half Tobacco
+- **Andrew Jergens Company**: Woodbury Soap, Jergen’s Lotion
+- **Bayuk Cigars**: Phillies Cigars
+- **Best Foods Company**: Hellman’s Mayonnaise
+- **Bristol-Myers**: Ipana, Vitalis, Sal Hepatica, Ingram’s Milkweed Cream, Mum, Minit Rub
+- **Brown and Williamson Tobacco**: Raleigh, Kool, Avalon, Bugler Tobacco, Wings
+- **California Pruce and Apricot Growers**: Sunsweet
+- **Campbell**; Campbell Soups, Franco–American Spaghetti
+- **Carnation Company**: Carnation Evaporated Milk, Friskies
+- **Carter Products**: Arrid, Carter’s Little Liver Pills, Nair
+- **Centaur Company**: Fletcher’s Castoria, Molle
+- **Chesebrough Mfg. Company**: Vaseline
+- **Chrysler Corp**: Chrysler, Plymouth, DeSoto
+- **Colgate – Palmolive**: Palmolive, Colgate, Octagon, Crystal Soap, Super Suds, Kleenex, Halo Shampoo
+- **Congress Cigar Company**: La Palina Cigars
+- **Continental Baking**: Wonder Bread, Hostess
+- **Corless Lamont & Company**: Nestle’s Chocolates, Pond’s Face Cream, Danya Hand Lotion
+- **Corn Products Refining Company** (see Wasey)
+- **Cudahy**: Old Dutch Cleanser
+- **Cummer Products Company**: Molle, Energine
+- **Curtis Publishing Co**: Saturday Evening Post
+- **Delaware, Lackawanna and Western Coal Co.**: Blue Coal
+- **Derby Foods**: Peter Pan
+- **Drackett Co**: Drano, Windex
+- **E. Fougera & Company**: Vapex
+- **Emerson Drugs**: Bromo-Seltzer
+- **Eversharp**: Schick
+- **F. Lorillard Company**: Old Gold
+- **General Baking Company**: Bond Bread
+- **General Cigar Company**: Robert Burns
+- **General Foods**: Swans Down, Calumet, Post, Maxwell House, Jell–O, Grape- Nuts, Sanka, Diamond Crystal Salt, Huskies, Log Cabin, Minute Tapioca, Postum, Gaines Dog Food, La France, Satina
+- **General Mills**: Gold Medal Flour, Kix, Softasilk, Calox, Wheaties, Cheerios, Bisquick, Betty Crocker, Sperry Flour, Pyequick
+- **George W. Luft Company**: Tangee
+- **Gold Dust Corporation**: Silver Dust
+- **Grove Labs**: Beaumont 4-Way Cold Tablets
+- **Heck Products**: Hecker’s H-O, Silverdust
+- **Herchel California Fruit**: Cantadino
+- **Jarman Shoe Company**: Friendly Five Shoes
+- **Jergens Co**: Woodbury
+- **Kay Daumit, Inc**: Lustre Cream Shampoo
+- **Kellogg Co**: Pep, All Bran, Raisin Bran, Shreaded Wheat, Gro-Pup
+- **Kraft**; Parkay, Velveeta
+- **Lambert Pharmacal Company**: Listerine
+- **Larus & Brothers**: Edgeworth Tobacco
+- **Lehn and Fink**: Hinds, Lysol, Pebeco Toothpaste, Tussy
+- **Lever Brothers**: Rinso, Spry, Swan, Lifebuoy, Dove, Pepsodent, Lipton, Lux, Trim Hair Tonic
+- **Lewis-Howe**: Tums, NR Tablets
+- **Liggett & Myers**: Chesterfield
+- **Los Angeles Soap Company**: White King Soap
+- **Macfadden Publications**: True Story Magazine
+- **Manhattan Soap Company**: Sweetheart Soap, Blue–White Flakes
+- **Miles Laboratories**: Alka-Seltzer, One–A–Day Vitamins, Nervine
+- **Morrell & Co**: Red Heart
+- **National Biscuit Company**: Wheatsworth Crackers, Shredded Wheat, Ritz
+- **National Dairy Products**: Kraft, Sealtest
+- **National Sugar Refining Company**: Jack Frost Sugar
+- **Nehi Inc.**: Royal Crown Cola
+- **Nestle’s Milk Products**: Nescafe
+- **Norwich Pharmacal Co**: Pepto–Bismol, Unguentine
+- **Penick & Ford, Ltd.**: Vermont Maid Syrup
+- **Pharmaco/Health Products**: Feen-A-Mint, Cod Liver Oil, Chooz
+- **P. Lorillard Co**: Old Golds
+- **Procter and Gamble**: Dreft, Chipso, Oxydol, Camay, Ivory, Spic and Span, Crisco, Duz, Lava, Teel, Tide, Dash, Drene, White Naptha, Prell
+- **Quaker Oats**: Aunt Jemima, Puffed Wheat and Puffed Rice
+- **R. B. Davis Company**: Cocomalt
+- **R. B. Semler Co**: Kreml Shampoo
+- **Reiser Company**: Venida Hair Nets
+- **R. J. Reynolds**: Camels, Prince Albert Tobacco
+- **R. L. Watkins Company**: Dr. Lyons Tooth Powder
+- **Schulter Candy Co**: Old Nick, Bit–O’Honey
+- **Servel, Inc.**: Electrolux Refrigerators
+- **Sherwin-Williams**: Acme, Sherwin Williams Paints
+- **Stanco**: Flit, Mistol, Nujol
+- **Standard Brands**: Tender Leaf Tea, Royal Gelatin, Chase & Sanborn, Fleischmann’s Yeast, Shefford Cheese
+- **Standard Oil**: Esso
+- **Sterling**: Dr. Lyons, Cal-Aspirin, Bayer, Phillips Milk of Magnesia, Haly’s MO, Energine, Ironized Yeast, Campho–Pehnique, Fletcher’s Castoria
+- **Swift & Company**: Formay Shortening, Quick Arrow Soap, Sunbrite Cleanser, Vigoro Fertilizer
+- **Texas Company, The**: Texaco
+- **Tide Water Oil Sales**: Tydol
+- **Triangle Publications**: 17 Magazine
+- **Trimount Clothing Co**: Clippercraft Clothes
+- **United Drug Company**: Rexall
+- **Wander Company**: Ovaltine
+- **Wasey Products**: Kreml, Linit, Karo, Musterole, Zemo, Barbasol
+- **Western Clock Company**: Big Ben, Westclox
+- **W. F. Young**: Absorbine Jr.
+- **Whitehall Pharmaceutical Company** (Division of American Home Products)
+- **William A. Warner Co**: Richard Hudnut
+- **William Scull Co**: Boscul Tea
+- **Williamson Candy Co**: O’Henry
+- **Wyeth Chemical Company**: Jad Salts

@@ -1,0 +1,25 @@
+name: Check book
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild single-file edition
+        run: python tools/combine.py
+      - name: Single-file edition is up to date
+        run: |
+          git diff --exit-code -- dist/ || {
+            echo "::error::dist/ is out of date. Run 'python tools/combine.py' and commit the result."
+            exit 1
+          }
+      - name: Check links and anchors
+        run: python tools/check_links.py

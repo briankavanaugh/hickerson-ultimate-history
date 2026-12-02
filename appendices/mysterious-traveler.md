@@ -1,0 +1,78 @@
+[Contents](../README.md)
+
+# The Mysterious Traveler
+
+*The following shows are all available*
+
+- **1/30/44** The House of Death
+- **2/27/44** The Good Die Young
+- **4/9/44** Beware of Tomorrow (DS)
+- **4/16/44** The Accusing Corpse
+- **5/14/44** Ghost Makers (RE)
+- **7/2/44** Queen of the Cats (DS)
+- **9/24/44** Death Laughs Last (DS)
+- **1/6/45** They Who Sleep (DS)
+- **3/10/45** The Case of Charles Foster (AS) 3/14/50 The Big Brain (DS)
+- **3/24/45** Death Comes To Adolph Hitler
+- **3/31/45** Murderer Goes Free
+- **8/25/46** Death is the Visitor (AS)
+- **9/1/46** No One on the Line
+- **9/8/46** Symphony of Death (AS)
+- **12/29/46** If You Believe
+- **1/5/47** New Year’s Nightmare
+- **1/12/47** No Grave Will Hold Me
+- **1/26/47** You Won’t Escape Me (RE)
+- **3/9/47** The Woman in Black (AS)
+- **4/13/47** Dark Destiny (Same as 9/24/44) 5/1/51 The Planet Zevius (AS)
+- **5/25/47** Mind Over Murder
+- **6/15/47** Death is the Judge
+- **7/6/47** Locomotive Ghosts
+- **7/27/47** The Man the Insects Hated
+- **9/7/47** Vacation From Life
+- **10/21/47** Death is My Caller
+- **1/6/48** Death is at the Throttle (RE)
+- **1/20/48** The Man in the Black Derby
+- **2/24/48** The Man Who Died Twice (DS) 1/22/52 Change of Address
+- **3/16/48** They Struck It Rich
+- **4/20/48** Murder in Jazz Time
+- **5/11/48** I Won’t Die Alone
+- **5/18/48** Death Writes a Letter
+- **6/8/48** Murder is My Business
+- **6/15/48** Queen of the Cats
+- **6/22/48** Zero Hour (DS)
+- **7/6/48** The Man Who Vanished
+- **8/10/48** The Visiting Corpse
+- **9/21/48** Death Has 1,000 Faces
+- **10/5/48** Death Rings Down the Curtain (DS)
+- **11/11/48** Till Death Do Us Part
+- **1/6/49** The Devil and the Deep Blue Sea
+- **3/29/49** Death Has a Cold Breath
+- **4/19/49** Out of the Past
+- **6/14/49** No Grave Can Hold Me
+- **10/11/49** The Last Survivor (AS)
+- **1/10/50** Survival of the Fittest (AS)
+- **2/7/50** The Man Who Tried To Save Lincoln (AS)
+- **4/4/50** The Man From Singapore
+- **4/11/50** Operation Tomorrow
+- **4/18/50** Death At 50 Fathoms (DS)
+- **4/25/50** I Died Last Night (AS)
+- **5/2/50** S O S (AS)
+- **5/23/50** The Lady in Red
+- **6/6/50** Murder Without Crime (Killer At Large) (AS)
+- **7/18/50** Killer Come Home (AS)
+- **9/5/50** Mind Over Murder (RE)
+- **3/13/51** The Knives of Death
+- **8/28/51** Fire in the Sky
+- **10/9/51** The Man Who Knew Everything
+- **11/6/51** Behind the Locked Door
+- **11/20/51** The Most Famous Man in the World
+- **12/11/51** Hideout
+- **12/25/51** Christmas Story
+- **1/8/52** It’s Only Money
+- **1/15/52** Key Witness
+- **1/29/52** Stranger in the House
+- **2/19/52** Strange New World
+- **3/25/52** Two of a Kind (RE)
+- **4/29/52** Murder in 2952
+- **6/3/52** The Haunted Trailer
+- **6/17/52** Green Death

@@ -1,0 +1,62 @@
+[Contents](../README.md)
+
+# The Saint
+
+*Official Script Titles are <u>Underlined</u>*
+
+- **10/1/47** Mystery on the High Seas (BH)
+- **10/15/47** Gangster District Attorney (CLa)
+- **10/22/47** ??? (RSh)
+- **7/31/49** <u>The Saint Goes Underground</u>
+- **8/14/49** (Mr. Ritchie responsible for 3 killings)
+- **9/18/49** (About Dr. Norman, a color-blind schizophrenic)
+- **11/6/49** <u>The Case of the Unhappy Homicide</u>
+- **11/13/49** <u>The Case of the Blond Who Lost</u> <u>Her Head</u>
+- **1/8/50** <u>The Cake That Killed</u>
+- **1/22/50** Murder in the Theater.  <u>The Case of</u> <u>the Lonesome Slab</u> (AV)
+- **1/29/50** Mr. Big Shot (Treasury Agent officer, John Daniels, murdered)
+- **6/11/50** The Prize Fighter.  <u>The Sinister</u> <u>Sneeze</u> (AV)
+- **6/18/50** <u>A Sonata for Slayers</u>
+- **7/2/50** Search For a Killer.  <u>A Real Gone</u> <u>Guy</u> (AV)
+- **7/9/50** Contract on the Saint.  <u>The Problem</u> <u>of the Peculiar Payoff</u> (AV)
+- **7/16/50** The Death of the Saint.  <u>Follow the</u> <u>Leader</u> (AV)
+- **7/23/50** The Fighter’s Contract.  <u>The</u> <u>Frightened Author</u> (AV)
+- **7/30/50** The Author of Murder.  <u>The Case of</u> <u>the Previewed Crime</u> (AV)
+- **8/6/50** <u>The Corpse Said Ouch</u> (Dead Girl’s Diamonds (CLa)
+- **8/13/50** <u>Reflection on Murder</u>
+- **8/27/50** <u>Cupid and the Corpse</u> (Tony Cartega) (CLa)
+- **9/3/50** <u>Baseball Murder</u>
+- **9/10/50** <u>The Horrible Hamberger (DS)</u>
+- **9/17/50** <u>The Ghost That Giggled</u>
+- **9/24/50** <u>Dossier on a Doggone Dog</u>
+- **10/29/50** Wanted as a Husband.  <u>It’s Snow</u> <u>Use</u> (AV)
+- **11/5/50** The Kidnapped Daughter.  <u>Miss</u> <u>Godby’s School for Girls</u> (AV)
+- **11/12/50** The Return of Harry Morgan.  <u>The</u> <u>Dame on the Doorstep</u> (AV)
+- **11/19/50** Murder Plot in Prison.  <u>No Hiding</u> <u>Place</u> (AV)
+- **11/26/50** The Missing Picture.  <u>The Terrible</u> <u>Tintype</u> (AV)
+- **12/3/50** The Young Detective.  <u>Martin</u> <u>Hickerson, Private Eye</u> (AV)
+- **12/10/50** The Monkey.  <u>The Chiseling</u> <u>Chimpanzee</u> (AV)
+- **12/17/50** The Flight.  <u>Simon Minds the Baby</u> (AV)
+- **12/24/50** Christmas Eve Problems.  <u>Santa</u> <u>Claus is No Saint</u> (AV)
+- **1/7/51** The Alive Dead Husband.  <u>Ladies</u> <u>Never Lie–Much</u> (AV)
+- **1/14/51** <u>Simon Takes a Curtain Call</u>
+- **1/21/51** <u>Tuba or Not Tuba, That is the</u> <u>Question</u>
+- **2/4/51** <u>The Carnival Murder</u> (AV)
+- **2/11/51** The Missing Bridegroom.  <u>The</u> <u>Bride Who Lost Her Groom</u> (AV)
+- **2/18/51** <u>Next of Kin</u>
+- **2/25/51** <u>The Big Swindle</u>
+- **3/4/51** <u>The What-Not What Got Hot</u>
+- **3/11/51** The Shipboard Mystery.  <u>Button,</u> <u>Button</u> (AV)
+- **3/18/51** <u>The Bird and Bees of E. Orange</u>
+- **3/25/51** The Intruder.  <u>Formula For Death</u> (AV)
+- **4/1/51** College Campus Threat.  <u>Simon</u> <u>Carries the Ivy</u> (AV)
+- **4/8/51** Hawthorne House Mystery.  <u>The</u> <u>Ghosts Who Came to Dinner</u> (AV)
+- **4/15/51** The Mayor’s Son.  <u>The Strange</u> <u>Bedfellows</u> (AV)
+- **4/22/51** The Missing Gun.  <u>The Lady Who</u> <u>Leaned</u> (AV)
+- **4/29/51** The Missing Husband.  <u>Fishes</u> <u>Gotta Eat</u>  (AV)
+- **5/20/51** The Red Rose.  <u>Pin No Roses on</u> <u>My Corpse</u> (AV) Last with Vincent Price
+- **5/27/51** The Military Instructor.  <u>The</u> <u>Children’s Crusade</u> (AV)  First with Tom Conway
+- **6/3/51** The Train.  <u>The Girl With the Lower</u> <u>Berth</u> (AV)
+- **7/1/51** The Cowboy.  <u>Death of a Cowboy</u> (AV)
+- **7/8/51** The Missing Angel.  <u>Satan’s Angels</u> (AV)
+- **7/15/51** The Nursemaid.  <u>No, My Darling</u> <u>Daughter</u> (AV)

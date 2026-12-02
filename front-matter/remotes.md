@@ -1,0 +1,95 @@
+[Contents](../README.md)
+
+# Locations of Remotes
+
+- What follows are the locations of many of the remotes listed in this book.
+- **Ambassador Hotel**: (Cocoanut Grove), Wilshire Blvd., Los Angeles, CA
+- **Aquarium Restaurant**: 7th Ave., New York City
+- **Aragon Ballroom**: Lick Pier, Pacific Ocean Park, Santa Monica, CA
+- **Aragon Ballroom**: West Lawrence Ave., Chicago, IL
+- **Arcadia Ballroom**: Washington, DC & New York City
+- **Band Box Club**: Chicago, IL
+- **Bill Green’s Casino**: Route 51, Pittsburgh, PA
+- **Biltmore Bowl**: Biltmore Hotel, South Olive St., Los Angeles, CA
+- **Biltmore Hotel**: (Golden Room), Cascades, New York & (Kitty Hawk Room), Dayton, OH
+- **Birdland**: New York City
+- **Bismarck Hotel**: (Walnut Room), Chicago, IL
+- **Blackhawk Restaurant**: Randolph St., Chicago, IL
+- **Blackstone Hotel**: (Mayfair Room), South Michigan Ave., Chicago, IL
+- **Blue Note**: Chicago, IL
+- **Brooklyn Heights Hotel**: Brooklyn, NY
+- **Casa Manana Ballroom Cafe**: Washington Blvd., Culver City, CA (Renamed Meadowbrook Gardens in 1945)
+- **Casino Gardens Ballroom**: Ocean Front, Ocean Park, CA
+- **Casino in the Park**: Essex House, Central Park South, New York City
+- **Chase Hotel**: (Chase Club), Forest Park, St. Louis, MO
+- **Chez Paree Club**: North Fairbanks Ct., Chicago, IL
+- **Claremont Hotel**: (Garden Room), Berkeley, CA
+- **Club Mocambo**: Sunset Blvd., Hollywood, CA
+- **Club Morocco**: Vine St., Hollywood, CA
+- **Cocoanut Grove** (see Ambassador Hotel)
+- **Copacabana Restaurant**: 60th St., New York City
+- **Drake Hotel**: (Camelia House), Chicago, IL
+- **Edgewater Beach Hotel**: (Marine Room), North Sheridan Ave., Chicago, IL
+- **Elitch’s Gardens**: (Trocadero Ballroom), Denver, CO
+- **El Patio Ballroom**: Market Street, San Francisco, CA
+- **400 Restaurant**: 5th Ave., New York City
+- **Frank Dailey’s Meadowbrook**: Cedar Grove, NJ
+- **Glen Island Casino**: Shore Rd., New Rochelle, NY
+- **Hollywood Palladium**: Sunset Blvd., Hollywood, CA
+- **Hotel Astor**: (Columbia Room; Starlight Roof), Times Square, New York City
+- **Hotel Commodore**: (Century Room), 42nd St., New York City
+- **Hotel Congress**: (Joseph Urban Room), Chicago, IL
+- **Hotel Dixie**: (Plantation Room), 43rd St., New York City
+- **Hotel Edison**: (Green Room), New York city
+- **Hotel La Salle**: (Lotus Room), Madison Ave., Chicago, IL
+- **Hotel Lexington**: (Hawaiian Room), Lexington Ave., New York City
+- **Hotel Lincoln**: (Blue Room), 44th St., New York City
+- **Hotel McAlfin**: (Marine Grill), New York City
+- **Hotel Mark Hopkins**: (Peacock Court), California St., San Francisco, CA
+- **Hotel New Yorker**: (Terrace Room), 8th Ave., New York City
+- **Hotel Peabody**: (Skyway), Memphis, TN
+- **Hotel Pennsylvania**: (Manhattan Room; later Cafe Rouge), 5th Ave., New York City; called Hotel Statler from 1949
+- **Hotel Piccadilly**: (Circus Lounge), New York
+- **Hotel Roosevelt**: (Grill Room), New York City
+- **Hotel Roosevelt**: (Blue Room), New Orleans, LA
+- **Hotel Sherman**: (College Inn; later The Panther Room), Randolph St., Chicago, IL
+- **Hotel Statler** (see Hotel Pennsylvania)
+- **Hotel Stevens**: (Boulevard Room), Chicago, IL
+- **Hotel St. Francis**: (Mural Room), Union Square, San Francisco, CA
+- **Hotel Taft**: (Grill Room), Times Square, New York City
+- **International Casino**: (Streets of Paris Room), New York City
+- **Jantzen Beach Park Ballroom**: Portland, OR
+- **Jenkin’s Pavilion**: Point Pleasant, NJ
+- **Latin Quarter**: West Randolph St., Chicago, IL
+- **Marine Ballroom**: Steel Pier, Atlantic City, NJ
+- **Mayflower Hotel**: Washington, DC
+- **Meadowbrook** (see Frank Dailey)
+- **Meadowbrook Gardens** (see Casa Manana)
+- **Melody Mill Ballroom**: Chicago, IL
+- **New Park Casino**: Palisades Amusement Park, NJ
+- **Pacific Square Ballroom**: Pacific Highway, San Diego, CA
+- **Palace Hotel**: (Rose Room Bowl), Market Street, San Francisco, CA
+- **Palmer House Hotel**: (Empire Room), East Monroe St., Chicago, IL
+- **Paradise Restaurant**: New York City
+- **Park Central Hotel**: (Cocoanut Grove), New York City
+- **Pelham Heath Inn**: Pelham Parkway, Bronx, NY
+- **Playland**: Rye, NY
+- **Post Lodge**: Boston Post Rd., Larchmont, NY
+- **Rainbow Rendezvous Ballroom**: 5th Ave. South, Salt Lake City, UT
+- **RCA Building**: (Rainbow Room), New York
+- **Ritz-Carlton Hotel**: (Ritz Roof), Boston, MA
+- **Roger Young’s Ballroom**: Washington Blvd., Los Angeles, CA
+- **Roseland Ballroom**: Broadway, NY
+- **Rustic Cabin**: Armonk, NY
+- **Saint Regis Hotel**: (Masonet Room), New York City
+- **Savoy Ballroom**: Lenox Ave., Harlem, NY
+- **Slapsie Maxie Rosenbloom’s Restaurant**: Miracle Mile, Los Angeles, CA
+- **Southland Cafe**: Boston, MA
+- **Steel Pier Ballroom**: Atlantic City, NJ
+- **Surf Beach Club**: Virginia Beach, BA
+- **Trianon Ballroom**: Firestone Blvd., South Gate, CA
+- **Trianon Ballroom**: South Cottage Grove, Chicago, IL
+- **Trocadero Restaurant**: Sunset Blvd., Los Angeles, CA
+- **Tropicana Hotel**: (Blue Room), Las Vegas, NV
+- **Waldorf-Astoria**: (Starlight Roof; Wedgewood Room), Park Ave., New York City
+- **Zanzibar Club**: Broadway, New York City
