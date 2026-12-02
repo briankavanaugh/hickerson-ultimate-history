@@ -6,6 +6,8 @@ Copyright © 1992, 1996, 2001, 2005, 2010, 2015 by Jay Hickerson. All rights res
 
 For information contact: [The Old Time Radio Researchers](https://www.otrr.org).
 
+The book's text remains © Jay Hickerson, with permission for OTRR to make it available.
+
 *Original edition: January 2015. Printed by Presto Print II/Minuteman Press, Hamden, CT.*
 
 ## About this edition
@@ -19,7 +21,7 @@ This Markdown edition was converted from the five PDFs of the 5th Revised editio
 
 ## Contributing
 
-This repository is the working copy of the Markdown edition, so corrections and additions can be proposed as pull requests, or through an [issue form](https://github.com/briankavanaugh/hickerson-ultimate-history/issues/new/choose) if you'd rather not use Git. The files under `shows/`, `front-matter/`, `appendices/` and `supplements.md` are the source. The single-file edition in [`dist/`](dist/) is generated from them by `tools/combine.py`. [CONTRIBUTING.md](CONTRIBUTING.md) explains how entries are laid out and how to submit a change, and [REVIEW.md](REVIEW.md) lists open questions from the conversion. The book's text remains © Jay Hickerson, as noted above, with permission for OTRR to make it available.
+This repository is the working copy of the Markdown edition, so corrections and additions can be proposed as pull requests, or through an [issue form](https://github.com/briankavanaugh/hickerson-ultimate-history/issues/new/choose) if you'd rather not use Git. The files under `shows/`, `front-matter/`, `appendices/` and `supplements.md` are the source. The single-file edition in [`dist/`](dist/) is generated from them by `tools/combine.py`. [CONTRIBUTING.md](CONTRIBUTING.md) explains how entries are laid out and how to submit a change, and [REVIEW.md](REVIEW.md) lists open questions from the conversion.
 
 ## Contents
 

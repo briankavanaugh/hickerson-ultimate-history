@@ -184,7 +184,7 @@ I want to thank all those people who kept me apprised of new shows in circulatio
 - **Martin Grams, Jr.** Box 189, Delta, PA 17314; Martin Grams, Jr. wrote a book which contains over 300 logs of dramatic shows. Order from McFarland (MG)
 - **Jerry Haendiges** (see above) has written many logs, many based on his own collection of over 65,000 programs. His web site is \<www.otrsite.com\>. This will connect you directly to his web site with a listing of over 200 logs which you can download. Phone/Fax is 562-696-4387. E-mail is \<Jerry@otrsite.com\>.
 - **Tom Heathwood** 22 Broadlawn Park, Chestnut Hill, MA 02167
-- **Jay Hickerson** 27436 Desert Rose Ct., Leesburg, FL 34748
+- **Jay Hickerson** *(address removed)*
 - **Charles Holmes** (WWW) http:/www.pe.net/~rnovak/whistler.htm
 - **James L Jones** 2437 Iron Canyon Dr., Park City, UT 84060 \<jjoz@earthlink.net\> (JJ) (has radio listings from 4 major newspapers on his web site (http://www.jjonz.us/RadioLogs/index.htm)
 - **Chuck Juzek** 5431 W Shore Dr., New Port Richey, FL 34652
@@ -230,10 +230,32 @@ Books are mentioned if logs or listings of radio personalities are included.
 
 ## Publications and Organizations
 
-### OLD-TIME RADIO PROGRAMS
+### Old-Time Radio Programs
 
-HELLO AGAIN (Jay Hickerson), 27436 Desert Rose Ct., Leesburg, FL 34748; 4x a year; $15 a year NOSTALGIA DIGEST (Steve Darnall), Box 421, Morton Grove, IL 60053 (847) 965-7763 \<twtdchuck@aol.com\>; bimonthly; $15 a year OLD-TIME RADIO DIGEST (Bob Burchett), 10280 Gunpowder Rd., Florence, KY 41042 (859) 282- 0333 \<bob\_burchett@email.msn.com\> bimonthly; $15 a year Bob Burchett also edits the internet newsletter for the Old-time Radio Reseachers Group (Old Radio Times) (www.otterprojectonline.info). You can also contact Jim Beshires
+- HELLO AGAIN (Jay Hickerson) *(address removed)*; 4x a year; $15 a year
+- NOSTALGIA DIGEST (Steve Darnall), Box 421, Morton Grove, IL 60053 (847) 965-7763 \<twtdchuck@aol.com\>; bimonthly; $15 a year
+- OLD-TIME RADIO DIGEST (Bob Burchett), 10280 Gunpowder Rd., Florence, KY 41042 (859) 282- 0333 \<bob\_burchett@email.msn.com\> bimonthly; $15 a year
+- Bob Burchett also edits the internet newsletter for the Old-time Radio Reseachers Group (Old Radio Times) (www.otterprojectonline.info). You can also contact Jim Beshires
 
 ### Clubs
 
-Many have newsletters indicated in ( ). Some may have discontinued. s ABBOTT AND COSTELLO FAN CLUB (Chris Costello) Box 2084, Toluca Lake, CA 91610 (Abbott and Costello Quarterly) AL JOLSON SOCIETY (Jim Brockson) 933 Fifth Ave., Prospect Park, PA 19076 (Jolson Journal) EDDIE CANTOR APPRECIATION SOCIETY, 14611 Valley Vista Blvd., Sherman Oaks, CA 91403 \<Ecantor@aol.com\> GALAXY PATROL FAN CLUB (Dale Ames) 144 Russell St., Worcester, MA 01609 (508) 755-3830 \<gp@telegram.infi.net\> (Tom Corbett, Space Patrol, etc.) JACK BENNY FAN CLUB (Laura Leff), Box 11288, Piedmont, CA 94611 \<Jackbenny@aol.com\> (Jack Benny Times) KATE SMITH FOUNDATION, Box 3575, Cranston, RI 02910; $15 a year; Web \<www.katesmith.org\> (Times of Kate Smith) LUM AND ABNER FAN CLUB (Tim Hollis), 81 Sharon Blvd., Dora, AL 35062 $15 a year <u>METROPOLITAN WASHINGTON OTR CLUB (Jack French), 5137 Richardson Dr., Fairfax, VA</u> <u>22032; (703) 978-1236 \<otrpiano@erols.com\> $20 a year (Radio Recall)</u> NATIONAL AUDIO THEATER (Sue Zizza), 115 Dikeman St., Hempstead, NY 11550; (516) 483-8321 \<Suemedia1\> $25 (National Audio Theater News) <u>OLD-TIME RADIO CLUB, (Richard Olday)100 Harvey Dr., Lancaster, NY 14086 (716) 684-1604;</u> <u>$17.50 a year (Illustrated Press) (Memories)</u> RADIO COLLECTORS OF AMERICA (Gerry Eskin) 28 Wolfe St. #1, W Roxbury, MA 02132 (RCA Newsletter) RADIO ENTHUSIASTS OF PUGET SOUND (W. Michael Sprague) 11732 NE 148th Pl., Kirkland, WA 98034 \<repsonline.org\> (Air Check) RADIO LISTENER’S LYCEUM (Robert Newman) 11509 Islandale Dr., Forest Park, OH 45240 $15 a year; (RLL on the Air) SILVER BULLET (Terry and Kay Klepey) Box 553, Forks, WA 98331 (Lone Ranger Fans) SOCIETY TO PRESERVE AND ENCOURAGE RADIO DRAMA, VARIETY & COMEDY (SPERDVAC), Box 669, Manhattan Beach, CA 90266 $25 first year; $15 following years (SPERDVAC Radiogram) STRAIGHT ARROW POWWOW (Bill Harper) 301 East Buena Vista Ave., North Augusta, GA 29841 YESTERDAY USA (Bill Bragg) 2001 Plymouth Rock, Richardson, TX 75081 (Airwaves) VIC AND SADE SOCIETY (Barbara Schwarz), 7232 N. Keystone Ave., Lincolnwood, IL 60646
+Many have newsletters indicated in ( ). Some may have discontinued. s
+
+- ABBOTT AND COSTELLO FAN CLUB (Chris Costello) Box 2084, Toluca Lake, CA 91610 (Abbott and Costello Quarterly)
+- AL JOLSON SOCIETY (Jim Brockson) 933 Fifth Ave., Prospect Park, PA 19076 (Jolson Journal)
+- EDDIE CANTOR APPRECIATION SOCIETY, 14611 Valley Vista Blvd., Sherman Oaks, CA 91403 \<Ecantor@aol.com\>
+- GALAXY PATROL FAN CLUB (Dale Ames) 144 Russell St., Worcester, MA 01609 (508) 755-3830 \<gp@telegram.infi.net\> (Tom Corbett, Space Patrol, etc.)
+- JACK BENNY FAN CLUB (Laura Leff), Box 11288, Piedmont, CA 94611 \<Jackbenny@aol.com\> (Jack Benny Times)
+- KATE SMITH FOUNDATION, Box 3575, Cranston, RI 02910; $15 a year; Web \<www.katesmith.org\> (Times of Kate Smith)
+- LUM AND ABNER FAN CLUB (Tim Hollis), 81 Sharon Blvd., Dora, AL 35062 $15 a year
+- <u>METROPOLITAN WASHINGTON OTR CLUB (Jack French), 5137 Richardson Dr., Fairfax, VA 22032; (703) 978-1236 \<otrpiano@erols.com\> $20 a year (Radio Recall)</u>
+- NATIONAL AUDIO THEATER (Sue Zizza), 115 Dikeman St., Hempstead, NY 11550; (516) 483-8321 \<Suemedia1\> $25 (National Audio Theater News)
+- <u>OLD-TIME RADIO CLUB, (Richard Olday)100 Harvey Dr., Lancaster, NY 14086 (716) 684-1604; $17.50 a year (Illustrated Press) (Memories)</u>
+- RADIO COLLECTORS OF AMERICA (Gerry Eskin) 28 Wolfe St. #1, W Roxbury, MA 02132 (RCA Newsletter)
+- RADIO ENTHUSIASTS OF PUGET SOUND (W. Michael Sprague) 11732 NE 148th Pl., Kirkland, WA 98034 \<repsonline.org\> (Air Check)
+- RADIO LISTENER’S LYCEUM (Robert Newman) 11509 Islandale Dr., Forest Park, OH 45240 $15 a year; (RLL on the Air)
+- SILVER BULLET (Terry and Kay Klepey) Box 553, Forks, WA 98331 (Lone Ranger Fans)
+- SOCIETY TO PRESERVE AND ENCOURAGE RADIO DRAMA, VARIETY & COMEDY (SPERDVAC), Box 669, Manhattan Beach, CA 90266 $25 first year; $15 following years (SPERDVAC Radiogram)
+- STRAIGHT ARROW POWWOW (Bill Harper) 301 East Buena Vista Ave., North Augusta, GA 29841
+- YESTERDAY USA (Bill Bragg) 2001 Plymouth Rock, Richardson, TX 75081 (Airwaves)
+- VIC AND SADE SOCIETY (Barbara Schwarz), 7232 N. Keystone Ave., Lincolnwood, IL 60646
